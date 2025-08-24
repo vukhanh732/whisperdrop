@@ -1,0 +1,48 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# TypeScript
+*.ts text
+*.tsx text
+
+# JavaScript
+*.js text
+*.jsx text
+*.mjs text
+
+# JSON
+*.json text
+
+# Markdown
+*.md text diff=markdown
+
+# YAML
+*.yml text
+*.yaml text
+
+# Terraform
+*.tf text
+*.tfvars text
+
+# Shell scripts
+*.sh text eol=lf
+
+# Docker
+Dockerfile text
+*.dockerfile text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.tar.gz binary
+*.tgz binary
+
+# Generated files
+package-lock.json binary
+yarn.lock binary
+pnpm-lock.yaml text
